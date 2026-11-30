@@ -1,7 +1,5 @@
 # Liliia Teodorovych — Profile Website
 
-A responsive personal profile website inspired by the simple two-column GitHub-style profile page in `yurkovskiy/yurkovskiy.github.io`.
-
 ## Files
 
 - `index.html` — page content and structure
